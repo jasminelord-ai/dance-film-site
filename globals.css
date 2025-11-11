@@ -1,0 +1,22 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: theme(colors.background);
+  --surface: theme(colors.surface);
+  --line: theme(colors.line);
+  --accent: theme(colors.accent);
+}
+
+html, body {
+  background: var(--bg);
+  color: white;
+}
+
+a { @apply hover:opacity-80; }
+
+.container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
